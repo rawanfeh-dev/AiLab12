@@ -1,0 +1,24 @@
+101 ?- consult(['/Users/rwanotp/Desktop/AiLab12.pl']).
+true.
+
+102 ?- travel('Dammam', 'Madinah', P).
+P = ['Dammam', 'Qatif', 'Madinah'] ;
+P = ['Dammam', 'Taif', 'Makkah', 'Madinah'] ;
+P = ['Dammam', 'Taif', 'Tabuk', 'Madinah'] .
+
+103 ?- travel('Riyadh', 'Makkah', P).
+P = ['Riyadh', 'Dammam', 'Qatif', 'Madinah', 'Makkah'] ;
+P = ['Riyadh', 'Dammam', 'Qatif', 'Madinah', 'Tabuk', 'Taif', 'Makkah'] ;
+P = ['Riyadh', 'Dammam', 'Taif', 'Makkah'] ;
+P = ['Riyadh', 'Dammam', 'Taif', 'Tabuk', 'Madinah', 'Makkah'] .
+
+104 ?- travel('Makkah', 'Riyadh', P).
+P = ['Makkah', 'Madinah', 'Tabuk', 'Taif', 'Dammam', 'Riyadh'] ;
+P = ['Makkah', 'Madinah', 'Qatif', 'Dammam', 'Riyadh'] ;
+P = ['Makkah', 'Taif', 'Dammam', 'Riyadh'] ;
+P = ['Makkah', 'Taif', 'Tabuk', 'Madinah', 'Qatif', 'Dammam', 'Riyadh'].
+
+105 ?- travel('Makkah', 'Madinah', P).
+P = ['Makkah', 'Madinah'] ;
+P = ['Makkah', 'Taif', 'Dammam', 'Qatif', 'Madinah'] ;
+P = ['Makkah', 'Taif', 'Tabuk', 'Madinah'].
